@@ -237,20 +237,20 @@ $throttler->check('login-' . md5($this->request->getIPAddress()), 5, MINUTE);
     <td width="50%"><img src="docs/img/login-gagal.png" alt="Login gagal" width="100%" /></td>
   </tr>
   <tr>
+    <td width="50%"><img src="docs/img/terlaluBanyakPercobaan.png" alt="Terlalu banyak percobaan" width="100%" /></td>
     <td width="50%"><img src="docs/img/403.png" alt="Halaman 403" width="100%" /></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="docs/img/dashboard-admin.png" alt="Dashboard admin" width="100%" /></td>
+    <td width="50%"><img src="docs/img/adminDaftarProduk.png" alt="Daftar produk (admin)" width="100%" /></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/img/kelola-pengguna.png" alt="Kelola pengguna (admin)" width="100%" /></td>
-    <td width="50%"><img src="docs/img/spark-routes.png" alt="Hasil php spark routes" width="100%" /></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/img/adminDaftarProduk.png" alt="Daftar produk (admin)" width="100%" /></td>
-    <td width="50%"><img src="docs/img/terlaluBanyakPercobaan.png" alt="Terlalu banyak percobaan" width="100%" /></td>
+    <td width="50%"><img src="docs/img/userProduk.png" alt="Daftar produk (user)" width="100%" /></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/img/userStructure.png" alt="Struktur tabel user" width="100%" /></td>
-    <td width="50%"><img src="docs/img/userProduk.png" alt="Daftar produk (user)" width="100%" /></td>
+    <td width="50%"><img src="docs/img/spark-routes.png" alt="Hasil php spark routes" width="100%" /></td>
   </tr>
 </table>
 
